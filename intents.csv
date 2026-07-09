@@ -1,0 +1,38 @@
+text,intent
+hostel irukka,hostel
+hostel facility,hostel
+is hostel available,hostel
+
+fees details,fees
+department fees,fees
+fees department wise,fees
+fees for cse,fees
+fees for computer science,fees
+fees for ai and ds,fees
+fees for artificial intelligence,fees
+fees for it,fees
+fees for information technology,fees
+fees for ece,fees
+fees for electronics,fees
+fees for eee,fees
+fees for electrical,fees
+fees for mech,fees
+fees for mechanical,fees
+fees for civil,fees
+fees for civil engineering,fees
+
+college address,college
+where is dce,college
+college location,college
+
+admission process,admission
+how to apply,admission
+admission epdi,admission
+steps for admission,admission
+when admission starts,admission
+
+documents required,documents
+what documents are required,documents
+documents for admission,documents
+certificates needed,documents
+what certificates are needed,documents
